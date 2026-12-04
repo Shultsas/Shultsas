@@ -19,7 +19,7 @@
     <img src="https://img.shields.io/badge/Website-ithelptym.ru-111111?style=for-the-badge&logo=safari&logoColor=white" alt="Website" />
   </a>
   &nbsp;
-  <a href="https://t.me/ithelptym_bot" target="_blank">
+  <a href="https://t.me/ithelptym" target="_blank">
     <img src="https://img.shields.io/badge/Telegram-@ithelptym-111111?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
   &nbsp;
@@ -36,5 +36,5 @@
 ### Выбранные проекты
 
 * **[ITHELP Тюмень](https://ithelptym.ru)** — основатель и разработчик. Платформа IT-поддержки, автоматизация приема заявок и клиентский сервис.
-* **[Telegram-бот поддержки](https://t.me/ithelptym)** — система тикетов 24/7 с маршрутизацией обращений по топикам и панелью ответа администратора.
+* **[Telegram-бот поддержки](https://t.me/ithelptym_bot)** — система тикетов 24/7 с маршрутизацией обращений по топикам и панелью ответа администратора.
 * **Мессенджер Pixar** — собственный пет-проект для обмена сообщениями.
