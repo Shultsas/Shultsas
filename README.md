@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="./banner.gif" width="100%" alt="Banner" />
+  <img src="./banner_1.gif" width="100%" alt="Banner" />
 
   <br /><br />
 
