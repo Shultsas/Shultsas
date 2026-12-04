@@ -1,6 +1,5 @@
 <div align="center">
 
-  <!-- Эстетичный атмосферный баннер -->
   <img src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg" width="0" height="0" />
   <img src="https://i.pinimg.com/originals/e4/26/70/e426702edf874b181aced1e2fa5c6cde.gif" width="100%" style="border-radius: 12px; max-height: 260px; object-fit: cover;" alt="Vibe Header" />
 
@@ -17,7 +16,6 @@
 
   <br />
 
-  <!-- Минималистичные кнопки-ссылки -->
   <a href="https://ithelptym.ru" target="_blank">
     <img src="https://img.shields.io/badge/Website-ithelptym.ru-111111?style=for-the-badge&logo=safari&logoColor=white" alt="Website" />
   </a>
@@ -48,7 +46,6 @@
 
 <br />
 
-<!-- Лаконичный виджет с инженерными цитатами -->
 <div align="center">
   <a href="https://github.com/Shultsas">
     <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&icon_color=58a6ff&border_color=30363d" alt="Dev Quote" />
