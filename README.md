@@ -1,7 +1,7 @@
 <div align="center">
 
   <img src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg" width="0" height="0" />
-  <img src="https://i.pinimg.com/originals/e4/26/70/e426702edf874b181aced1e2fa5c6cde.gif" width="100%" style="border-radius: 12px; max-height: 260px; object-fit: cover;" alt="Vibe Header" />
+  <img src="./banner.gif" width="100%" alt="Vibe Header" />
 
   <br /><br />
 
