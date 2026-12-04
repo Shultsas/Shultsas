@@ -1,7 +1,6 @@
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg" width="0" height="0" />
-  <img src="./banner.gif" width="100%" alt="Vibe Header" />
+  <img src="./banner.gif" width="100%" alt="Banner" />
 
   <br /><br />
 
@@ -39,15 +38,3 @@
 * **[ITHELP Тюмень](https://ithelptym.ru)** — основатель и разработчик. Платформа IT-поддержки, автоматизация приема заявок и клиентский сервис.
 * **[Telegram-бот поддержки](https://t.me/ithelptym)** — система тикетов 24/7 с маршрутизацией обращений по топикам и панелью ответа администратора.
 * **Мессенджер Pixar** — собственный пет-проект для обмена сообщениями.
-
-<br />
-
----
-
-<br />
-
-<div align="center">
-  <a href="https://github.com/Shultsas">
-    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&icon_color=58a6ff&border_color=30363d" alt="Dev Quote" />
-  </a>
-</div>
