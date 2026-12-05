@@ -10,10 +10,10 @@
   </a>
   -->
   <a href="https://t.me" target="_blank">
-    <img src="https://shields.io" alt="Telegram" />
+    <img src="https://badgen.net" alt="Telegram" />
   </a>
   <a href="mailto:shultsaswork@gmail.com">
-    <img src="https://shields.io" alt="Email" />
+    <img src="https://badgen.net" alt="Email" />
   </a>
 </div>
 
