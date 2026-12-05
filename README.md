@@ -1,7 +1,5 @@
 <div align="center">
-
-  <img src="./banner_1.gif" width="100%" alt="Banner" />
-
+  <img src="./glass.jpg" width="100%" alt="Banner" />
   <br /><br />
 
   <h1>Pavel Shultsas</h1>
@@ -15,10 +13,12 @@
 
   <br />
 
+  <!-- Временно скрытый баннер сайта:
   <a href="https://ithelptym.ru" target="_blank">
     <img src="https://img.shields.io/badge/Website-ithelptym.ru-111111?style=for-the-badge&logo=safari&logoColor=white" alt="Website" />
   </a>
   &nbsp;
+  -->
   <a href="https://t.me/ithelptym" target="_blank">
     <img src="https://img.shields.io/badge/Telegram-@ithelptym-111111?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
@@ -26,7 +26,6 @@
   <a href="mailto:shultsaswork@gmail.com">
     <img src="https://img.shields.io/badge/Email-shultsaswork@gmail.com-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-
 </div>
 
 <br />
