@@ -35,7 +35,7 @@
       </ul>
     </td>
     <td valign="middle" align="center" width="35%">
-      <img src="./glass.jpg" width="100%" alt="Pavel Shultsas" />
+      <img src="./Asuna.jpg" width="100%" alt="Pavel Shultsas" />
     </td>
   </tr>
 </table>
