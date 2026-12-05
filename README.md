@@ -24,7 +24,7 @@
   </a>
   &nbsp;
   <a href="mailto:shultsaswork@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Написать-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-shultsaswork@gmail.com-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 
 </div>
@@ -37,4 +37,3 @@
 
 * **[ITHELP Тюмень](https://ithelptym.ru)** — основатель и разработчик. Платформа IT-поддержки, автоматизация приема заявок и клиентский сервис.
 * **[Telegram-бот поддержки](https://t.me/ithelptym_bot)** — система тикетов 24/7 с маршрутизацией обращений по топикам и панелью ответа администратора.
-* **Мессенджер Pixar** — собственный пет-проект для обмена сообщениями.
