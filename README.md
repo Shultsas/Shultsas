@@ -9,12 +9,11 @@
     <img src="https://shields.io" alt="Website" />
   </a>
   -->
-  <a href="https://t.me" target="_blank">
-    <img src="https://badgen.net" alt="Telegram" />
-  </a>
-  <a href="mailto:shultsaswork@gmail.com">
-    <img src="https://badgen.net" alt="Email" />
-  </a>
+<p>
+  <a href="https://t.me"><b>✈️ Telegram: @ithelptym</b></a> &nbsp;·&nbsp;
+  <a href="mailto:shultsaswork@gmail.com"><b>✉️ Email: shultsaswork@gmail.com</b></a>
+</p>
+
 </div>
 
 <br />
